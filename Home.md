@@ -9,6 +9,9 @@ Welcome to the tec-accelerate-electrons wiki!
 
 
 ## electron beam ion sources
+
+simple source of free electrons for experiments is a cathode ray tube (CRT) in which a beam of electrons is emitted from a heated cathode and accelerated towards a phosphor-coated screen. The electrons in the beam can be manipulated and controlled with the use of electric and magnetic fields to create an image on the screen. Another example is the thermionic emission which occurs when a material is heated to a high temperature, causing electrons to be emitted from its surface due to thermal excitation. This method can be used to produce free electrons in a vacuum tube.
+
 - good old spark
 - Electron Cyclotron Resonance (ECR) Ion Sources
 - Electron Beam Ion Sources (EBIS)
