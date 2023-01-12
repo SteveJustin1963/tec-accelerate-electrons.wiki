@@ -9,6 +9,7 @@ Welcome to the tec-accelerate-electrons wiki!
 
 
 ## electron beam ion sources
+- good old spark
 - Electron Cyclotron Resonance (ECR) Ion Sources
 - Electron Beam Ion Sources (EBIS)
 - Photocathode Ion Sources
