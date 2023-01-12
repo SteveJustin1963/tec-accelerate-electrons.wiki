@@ -50,8 +50,7 @@ of electrons to hit a target accurately ? what feedback do you need ?
 The beam of electrons can be controlled to hit a target accurately by using electric and magnetic fields. The electric field is used to accelerate the electrons towards the target and the magnetic field is used to steer the beam and keep it focused on the target. This is done by applying a potential difference between the cathode and the anode, and by using a combination of electrodes and magnetic lenses. To control and manipulate the beam accurately, it is important to have feedback on the position, current, and angle of the beam. This feedback can be obtained through various methods such as beam-position monitors, current-monitoring devices, and diagnostic cameras. Additionally, the feedback also includes monitoring the position of the target and the stability of the experiment setup to ensure alignment and stability of the beam.
 
 ## control software 
-The control software would need to implement algorithms that can control the electric and magnetic fields in real-time, based on the feedback data obtained from the monitoring devices. The software would use this feedback to adjust the parameters of the electric and magnetic fields to keep the beam focused on the target.
-### example of pseudocode 
+The control software would need to implement algorithms that can control the electric and magnetic fields in real-time, based on the feedback data obtained from the monitoring devices. The software would use this feedback to adjust the parameters of the electric and magnetic fields to keep the beam focused on the target. pseudocode. `control_1_sudo.c`
 - Initialize the electric and magnetic fields to their initial values
 - Start the monitoring devices and obtain feedback on the position, current, and angle of the beam
 - Calculate the error between the current beam position and the target position
@@ -61,76 +60,13 @@ The control software would need to implement algorithms that can control the ele
 - functionalities to display real-time data on the 
   - position, 
   - current, 
-  - angle of the beam and the electric and magnetic fields, to store data for later analysis. 
+  - angle of the beam and the electric and magnetic fields, 
+to store data for later analysis. 
 
 It is important to note that this is a very basic example, in reality a control software that is used to control electron beams for experiments would be much more complex and robust with many more features, functions, and protection protocols.
-`control_1_sudo.c`
 
-  #include <stdio.h>
-
-  // Initialize electric and magnetic fields
-  int electric_field = 0;
-  int magnetic_field = 0;
-
-  // Start monitoring devices
-  int position, current, angle;
-
-  // Main control loop
-  while (1) {
-    // Get data from monitoring devices
-    position = get_position();
-    current = get_current();
-    angle = get_angle();
-
-    // Calculate error between current beam position and target position
-    int error = target_position - position;
-
-    // Adjust electric and magnetic fields
-    electric_field += error;
-    magnetic_field += error;
-
-    // Check for emergency/malfunction
-    if (check_emergency()) {
-      handle_emergency();
-    }
-
-    // Display data
-    display_data(position, current, angle, electric_field, magnetic_field);
-  }
-
-  // Function to get position from monitoring devices
-  int get_position() {
-    // Code to obtain position
-  }
-
-  // Function to get current from monitoring devices
-  int get_current() {
-    // Code to obtain current
-  }
-
-  // Function to get angle from monitoring devices
-  int get_angle() {
-    // Code to obtain angle
-  }
-
-  // Function to check for emergency/malfunction
-  int check_emergency() {
-    // Code to check for emergency
-  }
-
-  // Function to handle emergency/malfunction
-  void handle_emergency() {
-    // Code to handle emergency
-  }
-
-  // Function to display data
-  void display_data(int position, int current, int angle, int electric_field, int magnetic_field) {
-    printf("Position: %d, Current: %d, Angle: %d, Electric Field: %d, Magnetic Field: %d\n", position, current, angle, electric_field, magnetic_field);
-  }
-
-
-
-
+  
+ 
 
 
 ## The Lorentz force equation: 
