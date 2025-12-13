@@ -1,7 +1,7 @@
 ### Electron Spin: Theory and Mathematics
 
     Electron spin is an intrinsic angular momentum property of electrons (and other fermions), not literal rotation like classical spinning tops. It's a purely
-    quantum mechanical phenomenon, with magnitude fixed at (\hbar \sqrt{s(s+1)}) where (s = 1/2) for electrons, and (2s+1 = 2) possible states ("spin up" or
+    quantum mechanical phenomenon, with magnitude fixed at ($\hbar \sqrt{s(s+1)}$) where (s = 1/2) for electrons, and (2s+1 = 2) possible states ("spin up" or
     "spin down" along any axis).
 
     #### Historical Context and Discovery
